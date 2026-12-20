@@ -1,0 +1,433 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0"
+  xmlns:excerpt="http://wordpress.org/export/1.2/excerpt/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:wp="http://wordpress.org/export/1.2/">
+<channel>
+  <title><![CDATA[Merrow & Lisle]]></title>
+  <link>https://example.org</link>
+  <description><![CDATA[A luxury real estate brokerage: listings, services, fees]]></description>
+  <language>en-US</language>
+  <wp:wxr_version>1.2</wp:wxr_version>
+  <wp:base_site_url>https://example.org</wp:base_site_url>
+  <wp:base_blog_url>https://example.org</wp:base_blog_url>
+  <wp:author>
+    <wp:author_id>1</wp:author_id>
+    <wp:author_login><![CDATA[admin]]></wp:author_login>
+    <wp:author_display_name><![CDATA[Merrow & Lisle]]></wp:author_display_name>
+  </wp:author>
+  <item>
+    <title><![CDATA[Merrow & Lisle]]></title>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[]]></content:encoded>
+    <excerpt:encoded><![CDATA[]]></excerpt:encoded>
+    <wp:post_id>1</wp:post_id>
+    <wp:post_date><![CDATA[2026-10-13 09:00:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-10-13 09:00:00]]></wp:post_date_gmt>
+    <wp:comment_status><![CDATA[closed]]></wp:comment_status>
+    <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+    <wp:post_name><![CDATA[home]]></wp:post_name>
+    <wp:status><![CDATA[publish]]></wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>0</wp:menu_order>
+    <wp:post_type><![CDATA[page]]></wp:post_type>
+  </item>
+  <item>
+    <title><![CDATA[Fees]]></title>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[]]></content:encoded>
+    <excerpt:encoded><![CDATA[]]></excerpt:encoded>
+    <wp:post_id>2</wp:post_id>
+    <wp:post_date><![CDATA[2026-10-13 09:00:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-10-13 09:00:00]]></wp:post_date_gmt>
+    <wp:comment_status><![CDATA[closed]]></wp:comment_status>
+    <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+    <wp:post_name><![CDATA[pricing]]></wp:post_name>
+    <wp:status><![CDATA[publish]]></wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>0</wp:menu_order>
+    <wp:post_type><![CDATA[page]]></wp:post_type>
+  </item>
+  <item>
+    <title><![CDATA[About]]></title>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[]]></content:encoded>
+    <excerpt:encoded><![CDATA[]]></excerpt:encoded>
+    <wp:post_id>3</wp:post_id>
+    <wp:post_date><![CDATA[2026-10-13 09:00:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-10-13 09:00:00]]></wp:post_date_gmt>
+    <wp:comment_status><![CDATA[closed]]></wp:comment_status>
+    <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+    <wp:post_name><![CDATA[about]]></wp:post_name>
+    <wp:status><![CDATA[publish]]></wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>0</wp:menu_order>
+    <wp:post_type><![CDATA[page]]></wp:post_type>
+  </item>
+  <item>
+    <title><![CDATA[Contact]]></title>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[]]></content:encoded>
+    <excerpt:encoded><![CDATA[]]></excerpt:encoded>
+    <wp:post_id>4</wp:post_id>
+    <wp:post_date><![CDATA[2026-10-13 09:00:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-10-13 09:00:00]]></wp:post_date_gmt>
+    <wp:comment_status><![CDATA[closed]]></wp:comment_status>
+    <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+    <wp:post_name><![CDATA[contact]]></wp:post_name>
+    <wp:status><![CDATA[publish]]></wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>0</wp:menu_order>
+    <wp:post_type><![CDATA[page]]></wp:post_type>
+  </item>
+  <item>
+    <title><![CDATA[The Avenue Letter]]></title>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[]]></content:encoded>
+    <excerpt:encoded><![CDATA[]]></excerpt:encoded>
+    <wp:post_id>5</wp:post_id>
+    <wp:post_date><![CDATA[2026-10-13 09:00:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-10-13 09:00:00]]></wp:post_date_gmt>
+    <wp:comment_status><![CDATA[closed]]></wp:comment_status>
+    <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+    <wp:post_name><![CDATA[blog]]></wp:post_name>
+    <wp:status><![CDATA[publish]]></wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>0</wp:menu_order>
+    <wp:post_type><![CDATA[page]]></wp:post_type>
+  </item>
+  <item>
+    <title><![CDATA[What a private treaty sale involves]]></title>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[<p>Every autumn someone asks me, usually over coffee and a little warily, whether we really sell houses without listing them. We do. Thirty-eight percent of the houses Merrow &amp; Lisle has sold since 1998 changed hands this way, and in Belle Haven and Round Hill the share is closer to half.</p>
+<p>A private treaty sale is not a secret sale, and it is not a discount. It is a sale offered to a short list of buyers, by name, before the house is ever photographed for the public. Here is how one works, from the first visit to the closing table.</p>
+
+<h2>It starts with a quiet valuation</h2>
+<p>A principal visits, walks the house and the grounds, and measures the rooms that matter. We bring no photographer and leave no sign. Within ten working days you receive a written opinion of value, with the three or four recent sales it rests on, and our honest view of whether the house suits a private sale at all.</p>
+<p>Some houses do not. A house that needs to be seen to be understood, or one priced near the top of its street, often does better with a full Signature Listing. We will say so in the letter, and the valuation costs you nothing either way.</p>
+
+<h2>A named list, not a mailing list</h2>
+<p>Our private buyer list is short, and every name on it is a family we have met in person. Before a house goes to anyone, we check four things:</p>
+<ul>
+  <li>proof of funds on file, or a lender's letter dated this year;</li>
+  <li>a brief that genuinely matches the house, not merely its price;</li>
+  <li>a signed confidentiality letter covering the address and the price;</li>
+  <li>a buyer's agent, if they have one, who has agreed to the same terms.</li>
+</ul>
+<p>Ashby Oak House in Mid Country, the house in the drawing above, is being offered to eleven buyers this autumn. Each received a printed dossier by hand, with the survey, the floor plans and the disclosures, and none of it exists online.</p>
+
+<blockquote>
+  <p>The best houses on this coast rarely change hands through a sign on the lawn. They change hands through a phone call and a buyer who has been waiting for years.</p>
+</blockquote>
+
+<h2>Viewings by appointment</h2>
+<p>We show the house to one party at a time, always accompanied, and usually in the late afternoon, when the light is kind and the owners are out. Most private treaty sales see between four and nine viewings. The median time from signed mandate to contract was 23 days in 2025, against 61 days across all our sales.</p>
+
+<h3>When it is time to go public</h3>
+<p>If the right buyer is not on our list after thirty days, we talk about moving to a Signature Listing. The rate rises from 1.9 to 2.5 percent only if you decide to go public, and the film and photography are paid from our fee. Read more on our <a href="{theme:url:/pricing/}">published fees</a>, or <a href="{theme:url:/contact/}">write to me</a> and I will walk you through a sale we closed last spring.</p>
+<p><em>Honor Merrow, founding principal</em></p>]]></content:encoded>
+    <excerpt:encoded><![CDATA[More than a third of our houses sell without a public listing. How the quiet valuation, the named list of buyers and the confidentiality letter actually work.]]></excerpt:encoded>
+    <wp:post_id>6</wp:post_id>
+    <wp:post_date><![CDATA[2026-10-13 09:00:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-10-13 09:00:00]]></wp:post_date_gmt>
+    <wp:comment_status><![CDATA[closed]]></wp:comment_status>
+    <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+    <wp:post_name><![CDATA[private-treaty]]></wp:post_name>
+    <wp:status><![CDATA[publish]]></wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>0</wp:menu_order>
+    <wp:post_type><![CDATA[post]]></wp:post_type>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[theme_cover]]></wp:meta_key>
+      <wp:meta_value><![CDATA[img/blog/private-treaty.svg]]></wp:meta_value>
+    </wp:postmeta>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[theme_cover_alt]]></wp:meta_key>
+      <wp:meta_value><![CDATA[A modern two-story house with a glass ground floor, partly hidden behind a large tree]]></wp:meta_value>
+    </wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Pricing a house with no comparables]]></title>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[<p>Most houses in Darien are priced from their neighbors. Find three sales of similar houses on similar lots in the last year, adjust for a bathroom here and a pool there, and you are within a few percent. For most of the houses we sell, that method works, and we use it.</p>
+<p>Then there is the other kind. This spring I was asked to price a 1971 house in New Canaan with a round stair tower, a wing set at an angle to catch the afternoon sun, and a plan that makes sense only once you have walked it twice. The last house anything like it sold in 2009, in a different market. The spreadsheet had nothing to say.</p>
+
+<h2>Start with the plan, not the square footage</h2>
+<p>I trained as an architect, and I still price an unusual house the way I would read a drawing. Square footage is a poor guide when a third of it is a circular stair. Instead I count the rooms a family will actually use, and how they connect:</p>
+<ul>
+  <li>Can you cook and see the children at the same time?</li>
+  <li>Is there a bedroom on the ground floor for a parent, or for later?</li>
+  <li>Do guests have to pass the bedrooms to reach the terrace?</li>
+  <li>How much of the house is corridor?</li>
+</ul>
+<p>The New Canaan house measured 4,900 square feet. By that count it lived like a house of about 5,600, because almost none of it was corridor.</p>
+
+<h2>Then the light, and the lot</h2>
+<p>A one-off house is usually bought for a feeling, and the feeling is mostly light. I visit at three times of day and note which rooms work in each. The lot comes next: its frontage, what the zoning allows if a buyer wants to add a pool house, how private it is from the road in January, when the leaves are down.</p>
+
+<h2>Then three checks</h2>
+<p>With the house understood, I test a price against three things. What it would cost to build today, which sets a ceiling few buyers will cross. What conventional houses of a similar size and setting have sold for, which sets a floor. And who, by name, is looking: whether anyone on our private buyer list has asked for something like it.</p>
+
+<blockquote>
+  <p>A house with no comparables does not have no buyers. It has fewer, and each of them wants it more.</p>
+</blockquote>
+
+<p>We offered the New Canaan house privately at $3,950,000. Two families from the list viewed it in the first week, and it went under contract after nineteen days, at $25,000 over the asking price.</p>
+<p>If you own a house that the usual method cannot explain, a <a href="{theme:url:/contact/}">private valuation</a> is the right first step. I will walk it with you, and you will have a written opinion within ten working days.</p>
+<p><em>Priya Anand, principal, Darien and New Canaan</em></p>]]></content:encoded>
+    <excerpt:encoded><![CDATA[When the last sale like yours closed in 2009, the spreadsheet stops helping. How we price a one-off house from its plan, its light and its lot.]]></excerpt:encoded>
+    <wp:post_id>7</wp:post_id>
+    <wp:post_date><![CDATA[2026-09-29 09:00:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-09-29 09:00:00]]></wp:post_date_gmt>
+    <wp:comment_status><![CDATA[closed]]></wp:comment_status>
+    <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+    <wp:post_name><![CDATA[no-comparables]]></wp:post_name>
+    <wp:status><![CDATA[publish]]></wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>0</wp:menu_order>
+    <wp:post_type><![CDATA[post]]></wp:post_type>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[theme_cover]]></wp:meta_key>
+      <wp:meta_value><![CDATA[img/blog/no-comparables.svg]]></wp:meta_value>
+    </wp:postmeta>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[theme_cover_alt]]></wp:meta_key>
+      <wp:meta_value><![CDATA[A floor plan with a round stair tower and an angled wing, beside three crossed-out empty boxes]]></wp:meta_value>
+    </wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Selling a parent's house: the first ninety days]]></title>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[<p>Before I sold houses, I spent nine years drafting the trusts that owned them. Since then I have helped more than forty families sell a parent's house, and the hardest part is almost never the sale. It is the three months before it, when everything feels urgent and nobody is sure what to do first.</p>
+<p>This is the order I suggest to every executor I meet. It is not legal advice, and your estate lawyer comes first, but it is the order that has saved the most money and the fewest friendships.</p>
+
+<h2>Days one to fourteen: secure the house</h2>
+<ul>
+  <li>Change the locks, or at least collect every key you can find.</li>
+  <li>Call the insurer the same week. Many homeowner policies limit cover once a house has stood empty for 30 or 60 days, and a vacancy endorsement costs far less than a burst pipe.</li>
+  <li>Keep the heat, the power and the water on, and have the mail forwarded.</li>
+  <li>Take photographs of every room as it stands, before anything moves.</li>
+</ul>
+
+<h2>Days fifteen to forty-five: the court and the value</h2>
+<p>In Connecticut, the house cannot be sold until the probate court has appointed the executor and issued a fiduciary's certificate, and some estates also need the court's approval of the sale itself. Your lawyer will handle the filings. What you can do in the meantime is get a written opinion of the house's value as of the date of death. The estate's accountant will need it, and it often matters to the tax basis your family inherits. We write these as private valuations, within ten working days.</p>
+
+<h2>Days forty-five to seventy-five: the contents</h2>
+<p>Agree a simple rule among the siblings before anyone takes anything. The one I have seen work best is turns: each sibling chooses one piece in order, round after round, until everyone passes. Have the art and the silver appraised before the turns begin, not after. Then, and only then, call the estate sale company, the auction house and the charity truck, in that order.</p>
+
+<blockquote>
+  <p>Families rarely fall out over money. They fall out over the dining table, the piano and the photographs.</p>
+</blockquote>
+
+<h2>Days seventy-five to ninety: decide what not to fix</h2>
+<p>An executor's instinct is to fix everything. Resist it. Buyers of a house from an estate expect some work, and they price it in. We usually recommend repairing only what a buyer's inspector would flag as a safety issue or what would stop a lender, often the roof, the boiler and any active leak, and leaving the kitchen for the next family to choose.</p>
+<p>Our <a href="{theme:url:/pricing/}">Estate Mandate</a> covers all of this, including the coordination with counsel and trustees and a written report to the estate each month. If you are an executor and you are not sure where to begin, <a href="{theme:url:/contact/}">write to me directly</a>.</p>
+<p><em>Julian Lisle, founding principal</em></p>]]></content:encoded>
+    <excerpt:encoded><![CDATA[Probate, the contents, the siblings and the roof. The order an executor should take things in, from a former trusts lawyer who has done it forty times.]]></excerpt:encoded>
+    <wp:post_id>8</wp:post_id>
+    <wp:post_date><![CDATA[2026-07-28 09:00:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-07-28 09:00:00]]></wp:post_date_gmt>
+    <wp:comment_status><![CDATA[closed]]></wp:comment_status>
+    <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+    <wp:post_name><![CDATA[a-parents-house]]></wp:post_name>
+    <wp:status><![CDATA[publish]]></wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>0</wp:menu_order>
+    <wp:post_type><![CDATA[post]]></wp:post_type>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[theme_cover]]></wp:meta_key>
+      <wp:meta_value><![CDATA[img/blog/a-parents-house.svg]]></wp:meta_value>
+    </wp:postmeta>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[theme_cover_alt]]></wp:meta_key>
+      <wp:meta_value><![CDATA[A colonial house with shuttered windows and a fanlight over the door, moving boxes stacked outside]]></wp:meta_value>
+    </wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[One hour of perfect light]]></title>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[<p>Every house has one hour when it looks the way its owners remember it. Our job in the studio is to find that hour before we bring a camera through the door. It is rarely the hour that suits a photographer's calendar, and it is almost never midday.</p>
+<p>Since the studio came in house in 2016, we have shot 412 houses, and the routine has hardly changed. Three visits come before the shoot, and the shoot itself is usually the shortest of the four.</p>
+
+<h2>The first visit: listen</h2>
+<p>I walk the house with the owners and ask the same question in every room: when do you like it best? People know. The breakfast room on a winter morning, the library after dinner, the terrace in the last half hour before the mosquitoes. I write it all down, and I take no pictures at all.</p>
+
+<h2>The second visit: the compass</h2>
+<p>I come back alone with a compass, a sun chart for the week we plan to shoot, and a cheap camera. I stand in every room that faces east, south and west, and note when the sun reaches the floor, when it touches the far wall and when it leaves. On a house with good steel windows, the light can change the room completely in twenty minutes. By the end of the visit I have a timetable for the shoot, written room by room.</p>
+
+<h2>The third visit: the crew</h2>
+<p>Our preparation crew comes with me on the third visit. We agree what to move, what to paint, which lamps to replace and which shrubs to cut back from the windows. A room that is perfect at seven can be ruined by one dark lampshade. Everything the crew does is paid from our fee, so the seller is never asked to choose between a better photograph and an invoice.</p>
+
+<blockquote>
+  <p>We never add light that the house does not have. We only wait for the light it already makes.</p>
+</blockquote>
+
+<h2>Seven in the morning</h2>
+<p>There is one room we always photograph first, at about seven: whichever room faces east and holds the family's breakfast. In June the low sun comes in nearly flat, lays the shadow of every glazing bar across the floor, and makes even a plain kitchen look like somewhere you would want to start a day. By half past eight it has climbed, the shadows have shortened, and the moment is gone until tomorrow.</p>
+<p>We shot Hollow Ridge in Round Hill across four mornings and one long evening this spring, mostly because the family room faces due east and the first two mornings were grey. The owners asked if it was worth the trouble. The film had 11,000 views in its first week, and a buyer from our list booked a viewing on the second day.</p>
+<p>Film and photography come with every <a href="{theme:url:/pricing/}">Signature Listing</a>, paid from our fee at closing.</p>
+<p><em>Theo Castellane, director of the studio</em></p>]]></content:encoded>
+    <excerpt:encoded><![CDATA[Why our photographers visit a house three times before the shoot, and the one room we always photograph at seven in the morning.]]></excerpt:encoded>
+    <wp:post_id>9</wp:post_id>
+    <wp:post_date><![CDATA[2026-06-16 09:00:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-06-16 09:00:00]]></wp:post_date_gmt>
+    <wp:comment_status><![CDATA[closed]]></wp:comment_status>
+    <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+    <wp:post_name><![CDATA[perfect-light]]></wp:post_name>
+    <wp:status><![CDATA[publish]]></wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>0</wp:menu_order>
+    <wp:post_type><![CDATA[post]]></wp:post_type>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[theme_cover]]></wp:meta_key>
+      <wp:meta_value><![CDATA[img/blog/perfect-light.svg]]></wp:meta_value>
+    </wp:postmeta>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[theme_cover_alt]]></wp:meta_key>
+      <wp:meta_value><![CDATA[A camera on a tripod by a wall of windows, the low sun casting their grid across the floor]]></wp:meta_value>
+    </wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Docks, flood maps and the questions waterfront buyers ask]]></title>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[<p>Waterfront buyers fall in love on the porch and start asking questions in the car. I have watched it happen on Church Lane for fifteen years. The view does the selling, and then three pieces of paper decide whether the sale closes on time, at the price, or at all.</p>
+<p>If you own a house on the water between Compo Beach and Saugatuck Shores and you are thinking of selling, find these three before anyone else asks for them.</p>
+
+<h2>1. The elevation certificate</h2>
+<p>Almost every house on our stretch of shore sits in a mapped flood zone, and the first thing a careful buyer asks is how high the first floor sits above the base flood elevation on the map. The answer lives on an elevation certificate, a two page form signed by a licensed surveyor. It drives the flood insurance premium, and a buyer's lender will want it before the commitment letter.</p>
+<p>A current certificate costs a seller somewhere around $800 to $1,500 and a week of waiting. Discovering in week three of a contract that the old one was drawn before the house was raised can cost a great deal more. Last summer a house a mile down the shore from our office lost a buyer over exactly that, and the second buyer paid $340,000 less.</p>
+
+<h2>2. The dock's paperwork</h2>
+<p>A dock is not only a dock. It is a structure in tidal water, and it needs a permit from the state for what is there today, not what was there in 1974. Buyers and their lawyers will ask for:</p>
+<ul>
+  <li>the original permit for the dock, float and ramp, and any later changes;</li>
+  <li>any dredging permit for the slip, and when the slip was last dredged;</li>
+  <li>the depth at mean low water, which decides what boat the dock will hold.</li>
+</ul>
+<p>An unpermitted float can usually be put right, but it takes months. Better to start that clock before the house goes on the market.</p>
+
+<h2>3. A survey that shows the water</h2>
+<p>An ordinary boundary survey is not enough on the shore. The survey should show the high tide line, the seawall, any easements along the beach and the setbacks the town will apply to a new addition. Buyers at this level are often planning one, and they want to know before they offer whether they can build it.</p>
+
+<blockquote>
+  <p>A waterfront house sells on the view. It closes on the paperwork.</p>
+</blockquote>
+
+<p>We gather all three for every waterfront mandate we take, at our cost, as part of the dossier. The Cedar Pavilion near Compo Beach, offered this season, went to market with its file complete, and every buyer who has toured it has had the answers before the questions.</p>
+<p>If your house is on the water, <a href="{theme:url:/contact/}">write to the Westport office</a> and I will tell you which of the three you already have.</p>
+<p><em>Margaux Whitcombe, principal, Westport</em></p>]]></content:encoded>
+    <excerpt:encoded><![CDATA[Between Compo Beach and Saugatuck Shores, three documents decide most waterfront sales. Have them ready before the first viewing, not after the offer.]]></excerpt:encoded>
+    <wp:post_id>10</wp:post_id>
+    <wp:post_date><![CDATA[2026-04-28 09:00:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-04-28 09:00:00]]></wp:post_date_gmt>
+    <wp:comment_status><![CDATA[closed]]></wp:comment_status>
+    <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+    <wp:post_name><![CDATA[waterfront-questions]]></wp:post_name>
+    <wp:status><![CDATA[publish]]></wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>0</wp:menu_order>
+    <wp:post_type><![CDATA[post]]></wp:post_type>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[theme_cover]]></wp:meta_key>
+      <wp:meta_value><![CDATA[img/blog/waterfront-questions.svg]]></wp:meta_value>
+    </wp:postmeta>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[theme_cover_alt]]></wp:meta_key>
+      <wp:meta_value><![CDATA[A cross-section of a waterfront house and its dock, the dashed flood line just below the first floor]]></wp:meta_value>
+    </wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[How we find a house that is not for sale]]></title>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[<p>Most of the families who hire me have already looked. They have scrolled every listing in Greenwich and Darien twice, toured the six houses that came close, and decided that none of them is quite the house. Usually they are right. The house they want exists. It simply is not for sale yet.</p>
+<p>Of the buyers I have represented since 2019, two thirds closed on a house that never appeared on a public listing. Here is how a search like that runs.</p>
+
+<h2>First, a brief worth writing down</h2>
+<p>We start with a long conversation, at your kitchen table or ours, and I write a one page brief from it. Not a price and a bedroom count, but the things that make a house right: a level lawn for a seven year old who plays football, a walk to the Old Greenwich station, a study with a door that shuts, no road noise from the Merritt. A good brief rules out nine houses in ten. That is the point of it.</p>
+
+<h2>Then, the walks</h2>
+<p>I drive and walk the lanes the brief points to, usually early on a Saturday, with a notebook and the town's land records open on my phone. On a typical search I build a list of 30 to 60 houses that fit, whatever their owners might think about selling. Then I read up on each one: how long the family has owned it, whether the children have left, whether the house is held in a trust, and whether anything has changed lately.</p>
+
+<h2>The letters</h2>
+<p>Each owner on the list gets one letter, written by hand on the firm's paper and signed by me. It says that a family I represent has admired their house, that there is no deadline and no obligation, and that I would welcome a conversation whenever one suited them, this spring or in five years. I never name a price in the first letter, and I never send a second without a reply.</p>
+<blockquote>
+  <p>Most owners never answer. A few call within the week. One called me back four years later, and her house is the one my clients still live in.</p>
+</blockquote>
+<p>Last year I sent 212 letters across eleven searches. Nineteen owners agreed to talk, seven agreed to a private viewing, and five houses changed hands.</p>
+
+<h2>What the retainer pays for</h2>
+<p>A Buyer Search carries a $12,500 retainer, because this work is slow and it is all done before anyone knows if there will be a sale. It pays for my time on the walks, the research and the letters, and it is credited in full against our 2 percent fee when you close. Most searches run between four and nine months.</p>
+<p>If you have stopped finding anything worth seeing online, read our <a href="{theme:url:/pricing/}">fees for a retained search</a>, then <a href="{theme:url:/contact/}">write to me</a> with the house you have in mind.</p>
+<p><em>Desmond Okafor, principal, buyer search</em></p>]]></content:encoded>
+    <excerpt:encoded><![CDATA[Two thirds of our search clients buy a house that was never listed. The letters, the walks and the patience behind a retained buyer search, and what the retainer pays for.]]></excerpt:encoded>
+    <wp:post_id>11</wp:post_id>
+    <wp:post_date><![CDATA[2026-03-10 09:00:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-03-10 09:00:00]]></wp:post_date_gmt>
+    <wp:comment_status><![CDATA[closed]]></wp:comment_status>
+    <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+    <wp:post_name><![CDATA[not-for-sale]]></wp:post_name>
+    <wp:status><![CDATA[publish]]></wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>0</wp:menu_order>
+    <wp:post_type><![CDATA[post]]></wp:post_type>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[theme_cover]]></wp:meta_key>
+      <wp:meta_value><![CDATA[img/blog/not-for-sale.svg]]></wp:meta_value>
+    </wp:postmeta>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[theme_cover_alt]]></wp:meta_key>
+      <wp:meta_value><![CDATA[A site plan of three houses along a road, the middle one shaded and ringed by a dotted circle]]></wp:meta_value>
+    </wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Fourteen houses, and not one more]]></title>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[<p>Every January someone new to the firm asks why the whiteboard in the Greenwich office has fourteen lines under each name and no room for a fifteenth. The answer is a little embarrassing. In the spring of 1998, Julian and I sat in the carriage house with a legal pad and worked out how many houses one person could know properly. We arrived at fourteen, and then we drew the lines in permanent marker by mistake. We have kept the number, and the whiteboard, ever since.</p>
+
+<h2>What knowing a house properly takes</h2>
+<p>A principal who represents a house should be able to walk a buyer through it without the dossier in hand. That means a good deal more than the square footage:</p>
+<ul>
+  <li>the age of the roof, the boiler and the septic, and who serviced each last;</li>
+  <li>which rooms get the morning light, and which stay cold in February;</li>
+  <li>the story of the house, from the family who built it to the family selling it;</li>
+  <li>what the neighbors are planning, and what the town will and will not allow on the lot.</li>
+</ul>
+<p>Across a season, a principal also takes every viewing in person, writes to the seller each Friday, and sits at the closing table. Fourteen houses is roughly where that stops being possible and starts being a performance of it.</p>
+
+<h2>What the limit costs</h2>
+<p>It costs us real money, and we would rather say so. Last year the six of us turned away or referred 31 sellers because the principal for their town was full. At our median sale of $6.5 million, that is a great deal of fee walking out of the door, and most of it went to brokers we know and trust. We tell every one of those sellers who we are sending them to, and why.</p>
+
+<blockquote>
+  <p>When we are full, we say so. A house that waits three months for us is better served than a house we take on and neglect.</p>
+</blockquote>
+
+<p>It also means a slower start for some clients. In March and April, when Greenwich wakes up all at once, a seller may wait a few weeks for a line to open. Most choose to wait. A few, sensibly, do not.</p>
+
+<h2>Why we have not raised it</h2>
+<p>We have been asked to, often by people who mean well. The firm has grown from two principals to six, and it would be easy to let each of us carry twenty. But the numbers we are proudest of come straight from the limit: 61 median days from signed mandate to contract across every sale last year, and 97 percent of our 2025 sellers saying they would list with us again.</p>
+<p>So the whiteboard stays. If you are thinking about selling this spring, it is worth a call before the lines fill. Our <a href="{theme:url:/about/}">six principals</a> each cover their own towns, and the right one will tell you plainly whether there is room.</p>
+<p><em>Honor Merrow, founding principal</em></p>]]></content:encoded>
+    <excerpt:encoded><![CDATA[Every principal at Merrow & Lisle carries fourteen houses at most. Where the number came from in 1998, what it costs us each year, and why we have never raised it.]]></excerpt:encoded>
+    <wp:post_id>12</wp:post_id>
+    <wp:post_date><![CDATA[2026-01-20 09:00:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-01-20 09:00:00]]></wp:post_date_gmt>
+    <wp:comment_status><![CDATA[closed]]></wp:comment_status>
+    <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+    <wp:post_name><![CDATA[fourteen-houses]]></wp:post_name>
+    <wp:status><![CDATA[publish]]></wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>0</wp:menu_order>
+    <wp:post_type><![CDATA[post]]></wp:post_type>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[theme_cover]]></wp:meta_key>
+      <wp:meta_value><![CDATA[img/blog/fourteen-houses.svg]]></wp:meta_value>
+    </wp:postmeta>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[theme_cover_alt]]></wp:meta_key>
+      <wp:meta_value><![CDATA[Two rows of seven houses in fine gold line, with one more in dashes beyond a dividing line]]></wp:meta_value>
+    </wp:postmeta>
+  </item>
+</channel>
+</rss>

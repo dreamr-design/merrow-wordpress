@@ -1,0 +1,114 @@
+{
+  "$schema": "https://schemas.wp.org/wp/6.6/theme.json",
+  "version": 3,
+  "settings": {
+    "appearanceTools": true,
+    "color": {
+      "defaultPalette": false,
+      "defaultGradients": false,
+      "defaultDuotone": false,
+      "palette": [
+        {
+          "slug": "travertine",
+          "name": "Travertine",
+          "color": "#f2ede5"
+        },
+        {
+          "slug": "paper",
+          "name": "Paper",
+          "color": "#fbf8f3"
+        },
+        {
+          "slug": "stone",
+          "name": "Stone",
+          "color": "#e6ddd0"
+        },
+        {
+          "slug": "line",
+          "name": "Line",
+          "color": "#d2c6b6"
+        },
+        {
+          "slug": "ink",
+          "name": "Ink",
+          "color": "#1f171c"
+        },
+        {
+          "slug": "ink-2",
+          "name": "Ink 2",
+          "color": "#5b4e55"
+        },
+        {
+          "slug": "bronze",
+          "name": "Bronze",
+          "color": "#7f4f2d"
+        },
+        {
+          "slug": "aubergine",
+          "name": "Aubergine",
+          "color": "#2a1822"
+        },
+        {
+          "slug": "aubergine-2",
+          "name": "Aubergine 2",
+          "color": "#3a2431"
+        },
+        {
+          "slug": "line-dark",
+          "name": "Line Dark",
+          "color": "#56404c"
+        },
+        {
+          "slug": "champagne",
+          "name": "Champagne",
+          "color": "#d9c196"
+        },
+        {
+          "slug": "on-dark",
+          "name": "On Dark",
+          "color": "#f4ede4"
+        },
+        {
+          "slug": "mist",
+          "name": "Mist",
+          "color": "#c2b2ba"
+        }
+      ]
+    },
+    "spacing": {
+      "blockGap": null
+    },
+    "typography": {
+      "defaultFontSizes": false,
+      "fontFamilies": [
+        {
+          "name": "Albert Sans",
+          "slug": "albert-sans",
+          "fontFamily": "\"Albert Sans\", system-ui, sans-serif"
+        },
+        {
+          "name": "Marcellus",
+          "slug": "marcellus",
+          "fontFamily": "\"Marcellus\", \"Times New Roman\", serif"
+        },
+        {
+          "name": "Newsreader",
+          "slug": "newsreader",
+          "fontFamily": "\"Newsreader\", Georgia, serif"
+        }
+      ]
+    }
+  },
+  "templateParts": [
+    {
+      "name": "header",
+      "title": "Header",
+      "area": "header"
+    },
+    {
+      "name": "footer",
+      "title": "Footer",
+      "area": "footer"
+    }
+  ]
+}
