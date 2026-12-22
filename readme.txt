@@ -11,7 +11,7 @@ A luxury real estate brokerage: listings, services, fees
 
 Merrow & Lisle Private Real Estate, a fictional six-principal brokerage on the Connecticut Gold Coast (Greenwich, Darien, Westport) since 1998, selling a few remarkable houses a year, many off-market, under four published mandates: Buyer Search, Private Treaty, Signature Listing and Estate Mandate.
 
-Live demo: https://dreamr-design.github.io/dreamr-web/websites/merrow/preview
+Live demo: https://dreamrdesign.com/websites/merrow/preview
 
 == Installation ==
 
@@ -23,4 +23,4 @@ Live demo: https://dreamr-design.github.io/dreamr-web/websites/merrow/preview
 
 == Copyright ==
 
-Merrow WordPress theme, by Dreamr (https://dreamr-design.github.io/dreamr-web). The PHP code is under the license above; the design, stylesheet, scripts, images and copy are under LICENSE.md.
+Merrow WordPress theme, by Dreamr (https://dreamrdesign.com). The PHP code is under the license above; the design, stylesheet, scripts, images and copy are under LICENSE.md.

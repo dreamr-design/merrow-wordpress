@@ -6,24 +6,24 @@
 
 <!-- theme:badges -->
 <p align="center">
-  <a href="https://dreamr-design.github.io/dreamr-web/websites/merrow/preview"><img src="https://img.shields.io/badge/demo-live-2a1822" alt="demo: live"></a>
+  <a href="https://dreamrdesign.com/websites/merrow/preview"><img src="https://img.shields.io/badge/demo-live-2a1822" alt="demo: live"></a>
   <a href="https://github.com/dreamr-design/merrow-wordpress"><img src="https://img.shields.io/badge/format-WordPress-2a1822" alt="format: WordPress"></a>
   <img src="https://img.shields.io/badge/version-0.1.0-2a1822" alt="version: 0.1.0">
   <a href="LICENSE.md"><img src="https://img.shields.io/badge/license-free-2a1822" alt="license: free"></a>
-  <a href="https://dreamr-design.github.io/dreamr-web"><img src="https://img.shields.io/badge/more%20themes-Dreamr-2a1822" alt="more themes: Dreamr"></a>
+  <a href="https://dreamrdesign.com"><img src="https://img.shields.io/badge/more%20themes-Dreamr-2a1822" alt="more themes: Dreamr"></a>
 </p>
 <!-- /theme:badges -->
 
 Merrow & Lisle Private Real Estate, a fictional six-principal brokerage on the Connecticut Gold Coast (Greenwich, Darien, Westport) since 1998, selling a few remarkable houses a year, many off-market, under four published mandates: Buyer Search, Private Treaty, Signature Listing and Estate Mandate.
 
-Live demo: https://dreamr-design.github.io/dreamr-web/websites/merrow/preview
+Live demo: https://dreamrdesign.com/websites/merrow/preview
 
 Source repo: https://github.com/dreamr-design/merrow-wordpress
 
 <!-- theme:callout -->
 
 > [!NOTE]
-> This theme is free to use on any site, personal or commercial. The "Free theme by Dreamr" credit in the footer stays; to remove it, get a [credit-removal license](https://dreamr-design.github.io/dreamr-web/license).
+> This theme is free to use on any site, personal or commercial. The "Free theme by Dreamr" credit in the footer stays; to remove it, get a [credit-removal license](https://dreamrdesign.com/license).
 
 <!-- /theme:callout -->
 
@@ -69,7 +69,7 @@ Fill in the services in Appearance, Customize, Services. Every page is a templat
 - `/contact/` Contact
 - `/blog/` The Avenue Letter
 
-The pages show the email address support@dreamr.design: replace it with your own.
+The pages show the email address support@dreamrdesign.com: replace it with your own.
 
 ## Settings
 
@@ -100,4 +100,4 @@ The `free` license: use it on any site and keep the footer credit. See `LICENSE.
 
 ---
 
-A free theme by [Dreamr](https://dreamr-design.github.io/dreamr-web). More themes: https://dreamr-design.github.io/dreamr-web
+A free theme by [Dreamr](https://dreamrdesign.com). More themes: https://dreamrdesign.com
