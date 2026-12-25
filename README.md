@@ -50,7 +50,7 @@ wp import demo-content.xml --authors=create
 
 In Settings, Reading, choose "A static page" and set the homepage to Home and the posts page to Blog. Write posts as usual, each with a featured image and that image's alt text.
 
-Fill in the services in Appearance, Customize, Services. Every page is a template made of section patterns: edit, move or remove sections in Appearance, Editor, and change the palette and the fonts in its Styles panel.
+Fill in the services in Appearance, Customize, Services. Every page is a template made of section patterns: edit, move or remove sections in Appearance, Editor, and change the palette in its Styles panel. Most sections hold one Custom HTML block, so change the words between its tags.
 
 ## Contents
 
@@ -88,7 +88,7 @@ Set `slapform_form_id` and every form on the site (contact) delivers to your inb
 
 ## Design DNA
 
-[DESIGN.md](DESIGN.md) describes the palette, type, spacing and signature moves so a designer or an AI assistant can extend the site in the same voice.
+[DESIGN.md](DESIGN.md) describes the palette, type, spacing and signature moves so a designer or an AI assistant can extend the site in the same voice. An AI agent that reads `AGENTS.md` finds `DESIGN.md` by itself.
 
 ## Fonts
 
